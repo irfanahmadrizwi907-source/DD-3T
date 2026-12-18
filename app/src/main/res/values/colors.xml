@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_bg">#FF0C0D0F</color>
+    <color name="boss_cyan">#FF18A9EA</color>
+    <color name="boss_blue">#FF1B86C8</color>
+    <color name="pedal_cream">#FFD6D2BD</color>
+    <color name="led_red">#FFFF3A28</color>
+</resources>
